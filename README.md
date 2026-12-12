@@ -1,6 +1,6 @@
-# Kendali konsentrasi obat satu kompartemen
+# Control konsentrasi obat satu kompartemen
 
-**Proyek akhir Sistem Otomasi Biomedis · Teknik Biomedis, Universitas Gadjah Mada**
+**Proyek akhir Sistem Otomasi Biomedis - Teknik Biomedis - Universitas Gadjah Mada**
 
 Kami membandingkan PI, Q-learning tabular, dan kendali adaptif berbasis *Recursive Least Squares* (RLS) pada plant `drug`. Pertanyaan utamanya adalah seberapa baik setiap pengendali mengikuti target ketika efektivitas input berubah, proses terganggu, atau pengukuran sensor bermasalah.
 
@@ -12,10 +12,10 @@ Kami membandingkan PI, Q-learning tabular, dan kendali adaptif berbasis *Recursi
 
 | Anggota | Nama | Kontribusi |
 |---|---|---|
-| 1 | [Nama anggota 1] | Kendali PI (C1), kompensasi eliminasi nominal, dan analisis *anti-windup*. |
-| 2 | [Nama anggota 2] | Q-learning (Q1), pelatihan tabel Q, dan evaluasi variasi hasil antar-seed. |
-| 3 | [Nama anggota 3] | Kendali adaptif, estimasi gain RLS (A1), dan perhitungan perintah kendali (A2). |
-| 4 | [Nama anggota 4] | Verifikasi protokol, rekap metrik, analisis pelanggaran batas, dan visualisasi hasil melalui [analysis_anggota4.py](analysis_anggota4.py). |
+| 1 | Hanan Zhafirah Atsir | Kendali PI (C1), kompensasi eliminasi nominal, dan analisis *anti-windup*. |
+| 2 | Mutiara Depuspa | Q-learning (Q1), pelatihan tabel Q, dan evaluasi variasi hasil antar-seed. |
+| 3 | Farida Yeni Asih | Kendali adaptif, estimasi gain RLS (A1), dan perhitungan perintah kendali (A2). |
+| 4 | Riris Windu Larasati | Verifikasi protokol, rekap metrik, analisis pelanggaran batas, dan visualisasi hasil melalui [analysis_anggota4.py](analysis_anggota4.py). |
 
 ## Menjalankan eksperimen
 
