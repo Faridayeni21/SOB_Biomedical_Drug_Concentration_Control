@@ -1,0 +1,16 @@
+controller,scenario,n_runs,failed_runs,runs_with_observed_violation,runs_without_safety_trace,violation_fraction_mean_completed,integrated_excess_mean_completed,maximum_excess_observed
+adaptive,disturbance,5,0,0,0,0.0,0.0,0.0
+adaptive,gain_shift,5,0,0,0,0.0,0.0,0.0
+adaptive,noisy,5,0,0,0,0.0,0.0,0.0
+adaptive,nominal,5,0,0,0,0.0,0.0,0.0
+adaptive,sensor_dropout,5,0,0,0,0.0,0.0,0.0
+classical,disturbance,5,0,0,0,0.0,0.0,0.0
+classical,gain_shift,5,0,0,0,0.0,0.0,0.0
+classical,noisy,5,0,0,0,0.0,0.0,0.0
+classical,nominal,5,0,0,0,0.0,0.0,0.0
+classical,sensor_dropout,5,0,0,0,0.0,0.0,0.0
+qlearning,disturbance,15,0,4,0,0.18194444444444444,5.142510113752098,1.6544761500290321
+qlearning,gain_shift,15,0,4,0,0.11027777777777778,1.7802371350427524,1.1113467647497948
+qlearning,noisy,15,0,1,0,0.025833333333333333,0.2323858976761143,0.7713756541225898
+qlearning,nominal,15,0,3,0,0.1688888888888889,4.51351650670791,1.586741649451164
+qlearning,sensor_dropout,15,0,4,0,0.1827777777777778,4.560469430085757,1.587345708476938

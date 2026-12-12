@@ -1,0 +1,31 @@
+{
+  "mode": "final-suite",
+  "plant": "drug",
+  "episodes_per_training_seed": 300,
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "evaluation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004
+  ],
+  "scenarios": [
+    "nominal",
+    "disturbance",
+    "gain_shift",
+    "noisy",
+    "sensor_dropout"
+  ],
+  "n_evaluation_runs": 125,
+  "failed_runs": 0,
+  "complete_final_protocol": true,
+  "notes": [
+    "False complete_final_protocol means a wiring/development/smoke run, not a full submission.",
+    "Correct execution does not imply successful control or safety."
+  ]
+}
