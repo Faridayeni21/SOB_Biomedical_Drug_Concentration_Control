@@ -2,7 +2,7 @@
 
 **Proyek akhir Sistem Otomasi Biomedis - Teknik Biomedis - Universitas Gadjah Mada**
 
-Kami membandingkan PI, Q-learning tabular, dan kendali adaptif berbasis *Recursive Least Squares* (RLS) pada plant `drug`. Pertanyaan utamanya adalah seberapa baik setiap pengendali mengikuti target ketika efektivitas input berubah, proses terganggu, atau pengukuran sensor bermasalah.
+Proyek ini membandingkan PI, Q-learning tabular, dan kendali adaptif berbasis *Recursive Least Squares* (RLS) pada plant `drug`. Pertanyaan utamanya adalah seberapa baik setiap pengendali mengikuti target ketika efektivitas input berubah, proses terganggu, atau pengukuran sensor bermasalah.
 
 **Hasil utama.** Seluruh 125 episode evaluasi selesai. Pengendali adaptif menghasilkan RMSE rata-rata terendah pada kelima skenario. PI menggunakan biaya input rata-rata terendah pada kelima skenario. Sebanyak 16 dari 75 episode Q-learning mengalami setidaknya satu pelanggaran batas operasi.
 
