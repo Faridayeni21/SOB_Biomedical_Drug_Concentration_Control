@@ -1,0 +1,12 @@
+{
+  "protocol_checked": true,
+  "mode": "development",
+  "runs": 10,
+  "failed_runs": 0,
+  "complete_final_protocol": false,
+  "notes": [
+    "Protocol completeness does not imply safety.",
+    "Failed runs are retained separately; means and SD use completed runs only.",
+    "Difficult cases ranked by integrated excess then IAE among completed runs."
+  ]
+}

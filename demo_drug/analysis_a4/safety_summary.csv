@@ -1,0 +1,6 @@
+controller,scenario,n_runs,failed_runs,runs_with_observed_violation,runs_without_safety_trace,violation_fraction_mean_completed,integrated_excess_mean_completed,maximum_excess_observed
+demo,disturbance,2,0,0,0,0.0,0.0,0.0
+demo,gain_shift,2,0,0,0,0.0,0.0,0.0
+demo,noisy,2,0,0,0,0.0,0.0,0.0
+demo,nominal,2,0,0,0,0.0,0.0,0.0
+demo,sensor_dropout,2,0,0,0,0.0,0.0,0.0

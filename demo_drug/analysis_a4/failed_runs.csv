@@ -1,0 +1,1 @@
+plant,controller,scenario,seed,training_seed,failed,completion_fraction,RMSE,IAE,time_in_band_fraction,safety_violation_fraction,safety_excess_integral,max_safety_excess,control_energy,total_variation,limiter_fraction,final_abs_error,settling_after_step_80,failure_reason
